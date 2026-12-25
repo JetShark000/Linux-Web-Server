@@ -33,6 +33,14 @@ A hands-on Linux sysadmin project: building, securing and backing up a web serve
 | --- | --- | --- |
 | ![SSH login](screenshots/01-ssh-login.png) | ![apt upgrade](screenshots/02-apt-upgrade.png) | ![System info](screenshots/03-system-info.png) |
 
+### Day 1: Linux basics and Active Directory login (21 to 25 Dec 2026)
+
+- Practised moving around the filesystem and creating and reading files
+- Joined the server to my Active Directory domain, so only one admin group can log in with AD accounts and use `sudo`
+- The domain side of this is in [azure-infra-recovery-lab](https://github.com/JetShark000/azure-infra-recovery-lab)
+
+![Linux navigation practice](screenshots/04-linux-navigation.png)
+
 ### Next
 
 - [ ] Linux basics: filesystem, files, users, permissions, packages, processes
